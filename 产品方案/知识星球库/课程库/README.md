@@ -2,7 +2,7 @@
 title: 课程库 · README
 type: index
 status: active
-version: V0.6
+version: V0.12
 created: 2026-12-06
 updated: 2026-12-22
 tags: [知识星球, 课程库, 索引, WI教程]
@@ -16,7 +16,7 @@ related:
 # 课程库
 
 > **一句话**：这里放**摘要 + 飞书链接 + 配套作业**。教程正文在飞书，这里是**目录**。
-> 版本：V0.6 ｜ 36 门课（36 门已建）｜ 2026-12-22
+> 版本：V0.12 ｜ 36 门课（36 门已建）｜ 2026-12-22
 
 ---
 
@@ -79,11 +79,17 @@ related:
 | WI-31 | 认知鬼打墙检测 | [链接](https://ncnv42k4sfu4.feishu.cn/docx/XLEadBAc7otqlsxJAPCc4Pe7nDN) | 5（迭代期） | 105 块 / 17247 字 |
 | WI-32 | 行为诊断 | [链接](https://ncnv42k4sfu4.feishu.cn/docx/Xwr3dwrPkoobenxEkeWcTbutnZd) | 5（迭代期） | 115 块 / 19650 字 |
 
-### L4 作业表单课（1 张）
+### L4 作业表单课（7 张）
 
 | 编号 | 表单课 | 飞书链接 | 归属 WI | 难度 | 时长 | 状态 |
 |---|---|---|---|---|---|---|
 | FR-03 | 账号配置核对表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/KVnMdGbDfoV29jxmnFqcrmcinAe) | WI-02 | 入门 | 约 60 分钟 | ✅ |
+| FR-05 | 工具链核对表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/OC0Cd47rAoZjFaxJNQQcNypRn7g) | WI-04 / WI-12 | 进阶 | 约 2 小时（一次性配置）+ 后续每次调 | ✅ |
+| FR-06 | 选题卡 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/Nx2KdRIHyoFmYGxO86FcJNpnnYe) | WI-04A | 进阶 | 约 90 分钟（飞轮转起来后每天 30 分钟） | ✅ |
+| FR-14 | 洞见卡拼装记录表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/RoqAdJuLConB3IxtQwLcBcoknDg) | WI-18 | 进阶 | 2 小时 | ✅ |
+| FR-15 | 金句矿工验收表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/PXy2d59AiomX6SxluIfcIWEHnwb) | WI-18A | 进阶 | 90 分钟 | ✅ |
+| FR-18 | 踩坑转化记录表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/BRyudx4FqoRFvIxXsuNcs7jxnNc) | WI-16 | 进阶 | 2h | ✅ |
+| FR-19 | 社群运营排期表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/WT9Odv0oboP36cxRs5RcdQXCnEh) | WI-26 | 进阶 | 2h | ✅ |
 
 ### 阶段 0（准备期）（3 门）
 
