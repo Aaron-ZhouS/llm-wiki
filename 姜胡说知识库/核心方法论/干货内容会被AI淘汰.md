@@ -3,7 +3,7 @@ title: 干货内容会被AI淘汰
 type: concept
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-19
 tags: [姜胡说, 胡子哥, 个人IP, 干货内容, AI冲击, 断崖下滑, 信任感, 不可替代, 转型个人化内容, 康康]
 audience: ai-agent + self
 confidence: high
@@ -13,6 +13,7 @@ related:
   - "[[以终为始决定号怎么做]]"
   - "[[护城河是能量场不是形式]]"
   - "[[姜胡说知识库]]"
+  - "[[搜索流量与分发流量]]"
 ---
 
 # 干货内容会被AI淘汰

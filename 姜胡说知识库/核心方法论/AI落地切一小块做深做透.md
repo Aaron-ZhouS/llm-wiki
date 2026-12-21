@@ -3,7 +3,7 @@ title: AI落地切一小块做深做透
 type: concept
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-19
 tags: [姜胡说, 胡子哥, AI落地, 切一小块, 做深做透, 商业策划方案, 小B端, 打工者思维, 差异化, 土木老伙计]
 audience: ai-agent + self
 confidence: high
@@ -13,6 +13,7 @@ related:
   - "[[toB业务一家做透]]"
   - "[[先找用户再确定投入]]"
   - "[[姜胡说知识库]]"
+  - "[[只吃最肥的那条鱼]]"
 ---
 
 # AI落地切一小块做深做透
