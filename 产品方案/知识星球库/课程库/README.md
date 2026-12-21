@@ -2,7 +2,7 @@
 title: 课程库 · README
 type: index
 status: active
-version: V0.23
+version: V0.40
 created: 2026-12-06
 updated: 2026-12-22
 tags: [知识星球, 课程库, 索引, WI教程]
@@ -16,7 +16,7 @@ related:
 # 课程库
 
 > **一句话**：这里放**摘要 + 飞书链接 + 配套作业**。教程正文在飞书，这里是**目录**。
-> 版本：V0.23 ｜ 36 门课（36 门已建）｜ 2026-12-22
+> 版本：V0.40 ｜ 36 门课（36 门已建）｜ 2026-12-22
 
 ---
 
@@ -79,7 +79,7 @@ related:
 | WI-31 | 认知鬼打墙检测 | [链接](https://ncnv42k4sfu4.feishu.cn/docx/XLEadBAc7otqlsxJAPCc4Pe7nDN) | 5（迭代期） | 105 块 / 17247 字 |
 | WI-32 | 行为诊断 | [链接](https://ncnv42k4sfu4.feishu.cn/docx/Xwr3dwrPkoobenxEkeWcTbutnZd) | 5（迭代期） | 115 块 / 19650 字 |
 
-### L4 作业表单课（12 张）
+### L4 作业表单课（20 张）
 
 | 编号 | 表单课 | 飞书链接 | 归属 WI | 难度 | 时长 | 状态 |
 |---|---|---|---|---|---|---|
@@ -91,10 +91,18 @@ related:
 | FR-09 | 痛点清单表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/HuhSdEiwroYc5yxD0iqcyoNLnsc) | WI-08 | 高阶 | 约 90 分钟 | ✅ |
 | FR-10 | 产品设计说明书 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/MJfRdy7bfomL0VxZ8O9cbdMsneb) | WI-08 / WI-34 | 高阶 | 约 90 分钟 | ✅ |
 | FR-12 | 阶段验收申请表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/IWv3dDCH8oQc5ox9ok1cl2GDnMg) | WI-10A | 进阶 | 30天 | ✅ |
+| FR-13 | 灵感对撞记录表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/T5rudatpAoSzpSxtpEec68Hvnpg) | WI-01A | 进阶 | 90min | ✅ |
 | FR-14 | 洞见卡拼装记录表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/RoqAdJuLConB3IxtQwLcBcoknDg) | WI-18 | 进阶 | 2 小时 | ✅ |
 | FR-15 | 金句矿工验收表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/PXy2d59AiomX6SxluIfcIWEHnwb) | WI-18A | 进阶 | 90 分钟 | ✅ |
+| FR-16 | 爆款拆解报告表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/AXaZdrdLaojdmUxckIucV7JPnyh) | WI-35 / WI-03A | 高阶 | 2h | ✅ |
+| FR-17 | 行为诊断卡 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/JaMEdCiZ3oZeLfxajD3cEmnOnle) | WI-31 / WI-32 | 进阶 | 90min | ✅ |
 | FR-18 | 踩坑转化记录表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/BRyudx4FqoRFvIxXsuNcs7jxnNc) | WI-16 | 进阶 | 2h | ✅ |
 | FR-19 | 社群运营排期表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/WT9Odv0oboP36cxRs5RcdQXCnEh) | WI-26 | 进阶 | 2h | ✅ |
+| FR-20 | 闭环地图自检表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/VfiSdYjEGorrULxQkGlcEC9pnSd) | WI-20 / WI-23 | 高阶 | 3h | ✅ |
+| FR-21 | 平台数据体检表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/J9wqdoCxQolKtKxfPwqcuLYbn1b) | WI-02 / WI-07 | 入门 | 约 60 分钟 | ✅ |
+| FR-22 | 素材库登记表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/XIHXd6mDtop51mxjv0XcSunRnlf) | WI-05 / WI-03 | 进阶 | 90min | ✅ |
+| FR-23 | 提示词登记表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/Sk1Xd7WlioNOAfxfDkxclDaOnB0) | WI-04 / WI-12 | 进阶 | 约 2 小时（一次性配置）+ 后续每次调 | ✅ |
+| FR-24 | 变现工具链核对表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/L43Odzb3foTzcHx1MGccI1panYe) | WI-08 / WI-34 | 高阶 | 约 90 分钟 | ✅ |
 
 ### 阶段 0（准备期）（3 门）
 
