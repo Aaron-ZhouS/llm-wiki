@@ -2,7 +2,7 @@
 title: 课程库 · README
 type: index
 status: active
-version: V0.3
+version: V0.7
 created: 2026-12-06
 updated: 2026-12-22
 tags: [知识星球, 课程库, 索引, WI教程]
@@ -16,7 +16,7 @@ related:
 # 课程库
 
 > **一句话**：这里放**摘要 + 飞书链接 + 配套作业**。教程正文在飞书，这里是**目录**。
-> 版本：V0.3 ｜ 36 门课（36 门已建）+ 20 张 FR 作业表单课 ｜ 2026-12-22
+> 版本：V0.7 ｜ 36 门课（36 门已建）+ 24 张 FR 作业表单课 ｜ 2026-12-22
 
 ---
 
@@ -79,17 +79,21 @@ related:
 | WI-31 | 认知鬼打墙检测 | [链接](https://ncnv42k4sfu4.feishu.cn/docx/XLEadBAc7otqlsxJAPCc4Pe7nDN) | 5（迭代期） | 105 块 / 17247 字 |
 | WI-32 | 行为诊断 | [链接](https://ncnv42k4sfu4.feishu.cn/docx/Xwr3dwrPkoobenxEkeWcTbutnZd) | 5（迭代期） | 115 块 / 19650 字 |
 
-### L4 作业表单课（20 张）
+### L4 作业表单课（24 张）
 
 | 编号 | 表单课 | 飞书链接 | 归属 WI | 难度 | 时长 | 状态 |
 |---|---|---|---|---|---|---|
+| FR-01 | 个人 IP 定位书模板 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/Jgitd9EmCoqgSRxB7Nscy11Ense) | WI-01 | 进阶 | 约 6-8 小时（全量版）/ 40 分钟（速通版） | ✅ |
+| FR-02 | 十二维采访进度报告表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/MBXydzO3Soqgq5x40dOclHvGnNb) | WI-01 | 进阶 | 每维约 10 分钟填表 | ✅ |
 | FR-03 | 账号配置核对表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/KVnMdGbDfoV29jxmnFqcrmcinAe) | WI-02 | 入门 | 约 60 分钟 | ✅ |
+| FR-04 | 知识卡登记表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/X95BdueRAovVqCxIEXDc83yznLb) | WI-03 | 入门 | 每张卡约 10 分钟 | ✅ |
 | FR-05 | 工具链核对表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/OC0Cd47rAoZjFaxJNQQcNypRn7g) | WI-04 / WI-12 | 进阶 | 约 2 小时（一次性配置）+ 后续每次调 | ✅ |
 | FR-06 | 选题卡 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/Nx2KdRIHyoFmYGxO86FcJNpnnYe) | WI-04A | 进阶 | 约 90 分钟（飞轮转起来后每天 30 分钟） | ✅ |
 | FR-07 | 口播稿审核表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/WVhMdiOR4otKFtxNHdqc8WzGnpg) | WI-06 / WI-10 | 进阶 | 约 90 分钟（素材 30 + AI 2 + 改稿 20 + 复盘） | ✅ |
 | FR-08 | 短视频数据诊断表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/ZDgidnWWNof3wyxpmdhcAZlMngd) | WI-07 / WI-35 | 进阶 | 90min | ✅ |
 | FR-09 | 痛点清单表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/HuhSdEiwroYc5yxD0iqcyoNLnsc) | WI-08 | 高阶 | 约 90 分钟 | ✅ |
 | FR-10 | 产品设计说明书 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/MJfRdy7bfomL0VxZ8O9cbdMsneb) | WI-08 / WI-34 | 高阶 | 约 90 分钟 | ✅ |
+| FR-11 | 每日复盘表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/DHoLdW9aJoBG9CxSSjwcPKR8nqc) | WI-09 / WI-22 | 入门 | 每天 5-10 分钟 | ✅ |
 | FR-12 | 阶段验收申请表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/IWv3dDCH8oQc5ox9ok1cl2GDnMg) | WI-10A | 进阶 | 30天 | ✅ |
 | FR-13 | 灵感对撞记录表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/T5rudatpAoSzpSxtpEec68Hvnpg) | WI-01A | 进阶 | 90min | ✅ |
 | FR-14 | 洞见卡拼装记录表 | [已建](https://ncnv42k4sfu4.feishu.cn/docx/RoqAdJuLConB3IxtQwLcBcoknDg) | WI-18 | 进阶 | 2 小时 | ✅ |
@@ -227,7 +231,11 @@ related:
 | V0.1 | 2026-12-06 | 首版（错判：写成「课程准入标准」）| 大盛 |
 | V0.2 | 2026-12-06 | **改为课程索引**：36 门课按 5 阶段排表 + 每条记录模板 + 建课流程；WI-01 已建（飞书链接已填） | 大盛 |
 | V0.3 | 2026-12-22 | 24 张 FR 作业表单课全部入索引（FR-01~FR-24）；README 全量重建，版本流水去重连续 | 大盛 |
+| V0.4 | 2026-12-22 | 课程库重建：36 门课 / 21 张 FR 表单课 | 大盛 |
+| V0.5 | 2026-12-22 | 课程库重建：36 门课 / 22 张 FR 表单课 | 大盛 |
+| V0.6 | 2026-12-22 | 课程库重建：36 门课 / 23 张 FR 表单课 | 大盛 |
+| V0.7 | 2026-12-22 | 课程库重建：36 门课 / 24 张 FR 表单课 | 大盛 |
 
 ---
 
-*V0.3 · 2026-12-22 · 大盛 / 视频号「周盛说」*
+*V0.7 · 2026-12-22 · 大盛 / 视频号「周盛说」*
